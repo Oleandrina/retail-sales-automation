@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+logs/
+data/*.csv
+!data/sample_sales.csv
