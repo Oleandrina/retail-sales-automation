@@ -143,3 +143,14 @@ python main.py
 Данные о продажах являются синтетическими. Дата продажи определяется по времени последнего изменения CSV-файла. Повторная загрузка заменяет данные соответствующей кассы за день и предполагает наличие полной дневной выгрузки.
 
 Для выполнения автоматической задачи необходимы работающий компьютер и доступная база данных PostgreSQL.
+
+## Screenshots
+
+### Application logs
+![Application logs](img/logging.png)
+
+### PostgreSQL data
+![PostgreSQL data](img/postgresql.png)
+
+### Windows Task Scheduler
+![Windows Task Scheduler](img/scheduler.png)
